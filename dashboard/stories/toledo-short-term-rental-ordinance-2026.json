@@ -1,0 +1,64 @@
+{
+  "id": "toledo-short-term-rental-ordinance-2026",
+  "headline": "Toledo City Council introduces 3% short-term rental excise tax and $5,000 enforcement fines — Gadus-Sarantou package targets Airbnb and VRBO market amid 2027 budget pressure",
+  "section": "Citywide",
+  "tags": ["citywide"],
+
+  "posted_date": "2026-12-01",
+  "source_date": "2026-12-01",
+  "last_updated": "2026-12-01",
+
+  "paragraphs": [
+    "Toledo City Council's December 1, 2026 session took up two companion ordinances targeting the city's short-term rental market. Ordinance O-484-26, sponsored by Council members Theresa Gadus and George Sarantou, would establish a 3% excise tax on gross short-term rental revenue — covering Airbnb, VRBO, and similar platforms — with proceeds flowing to the city's General Fund. A companion enforcement ordinance raises fines for operating an unregistered short-term rental to $5,000. The Toledo Blade editorial board published a piece November 30 characterizing the December 1 session as a crackdown on the STR market. Vote outcome was not confirmed at the time of this brief; the December 1 session may have constituted a first reading rather than final passage.",
+    "The legislation arrives as Toledo enters 2027 budget season without the revenue backstop council expected. Toledo voters rejected Issue 16 — the city's 0.25% public safety income tax — on November 3, leaving Mayor Kapszukiewicz's $373.2 million 2027 budget proposal dependent on drawing approximately $25 million from reserves and absorbing 89 city layoffs effective January 4. Council members have been exploring supplemental revenue options throughout November; the STR excise tax is the most concrete new revenue proposal to reach the floor. If enacted, it would align Toledo with peer Ohio cities that have moved to tax platform-driven rentals as an accommodation revenue supplement distinct from the city's existing hotel-motel tax."
+  ],
+  "why_it_matters": "Toledo's 2027 budget gap is structural — the reserve draw is a one-year fix, not a solution. A 3% short-term rental excise tax creates a durable new revenue line from a market segment that has grown rapidly but previously contributed nothing to the General Fund. The enforcement ordinance is equally significant: a $5,000 fine for unregistered rentals gives the city real leverage to bring the gray market into compliance, expanding both the tax base and regulatory visibility over a housing sector that affects neighborhood character from Old West End to Uptown. The Gadus-Sarantou pairing signals broad council support; watch for the final vote and whether the ordinances pass as introduced or with amendments that adjust the rate or enforcement timeline.",
+
+  "people": [
+    {
+      "name": "Theresa Gadus",
+      "role": "Toledo City Council Member, District 6",
+      "search_terms": "Theresa Gadus Toledo City Council short-term rental ordinance"
+    },
+    {
+      "name": "George Sarantou",
+      "role": "Toledo City Council Member, District 3",
+      "search_terms": "George Sarantou Toledo City Council short-term rental ordinance"
+    }
+  ],
+
+  "sources": [
+    {
+      "title": "WTOL — Toledo considers 3% tax on Airbnb and VRBO short-term rentals, $5,000 fines for unregistered properties",
+      "url": "https://www.wtol.com/article/news/local/toledo-airbnb-vrbo-short-term-rental-tax-regulations-fines/512-5fdd5194-2d5b-40e3-9770-dcec7e0d424b"
+    },
+    {
+      "title": "The Blade — Editorial: Council crackdown on rentals coming (November 30, 2026)",
+      "url": "https://www.toledoblade.com/opinion/editorials/2026/11/30/editorial-council-crackdown-on-rentals-coming/stories/20261201013"
+    },
+    {
+      "title": "NewsForce247 — Toledo council takes up short-term rental tax and new rules on December 1",
+      "url": "https://newsforce247.com/toledo-council-takes-up-short-term-rental-tax-and-new-rules-on-december-1/"
+    }
+  ],
+
+  "locations": [
+    {
+      "shape": "point",
+      "label": "Toledo City Council — One Government Center",
+      "match": null,
+      "lat": 41.6617,
+      "lon": -83.5548
+    }
+  ],
+
+  "external_map_link": null,
+
+  "related_story_ids": [
+    "toledo-public-safety-income-tax",
+    "toledo-hotel-motel-licensing",
+    "lucas-county-budget-cut-2027"
+  ],
+
+  "search_terms": "Toledo short-term rental tax Airbnb VRBO excise 3 percent O-484-26 Gadus Sarantou ordinance 2026 enforcement fines budget"
+}
