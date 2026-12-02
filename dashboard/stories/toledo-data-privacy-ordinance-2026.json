@@ -1,0 +1,52 @@
+{
+  "id": "toledo-data-privacy-ordinance-2026",
+  "headline": "Toledo City Council passes comprehensive data privacy ordinance 11-0, requiring security standards and pre-approval review for all technology contracts",
+  "section": "Citywide",
+  "tags": ["citywide"],
+
+  "posted_date": "2026-12-02",
+  "source_date": "2026-12-01",
+  "last_updated": "2026-12-02",
+
+  "paragraphs": [
+    "Toledo City Council passed Councilman Sam Melden's 'data privacy and data protection guidelines' ordinance unanimously — 11-0, with Councilwoman Cerssandra McPherson absent — at the December 1, 2026 regular session. The ordinance establishes binding rules governing how city departments and contractors handle data, including data-sharing protocols, security standards, and a requirement that technology contracts be reviewed for compliance before council approval. The Blade reported Melden stated he was 'excited' about the passage. The measure emerged from the prolonged Flock ALPR governance debate but deliberately frames its scope as city-wide — covering all vendor relationships, not just surveillance technology — a design choice that makes it a durable governance infrastructure rather than a Flock-specific remedy.",
+    "A related ordinance by Councilman Adam Martinez — which would retain the city's Flock contracts while prohibiting specific uses of surveillance technology, including sharing data related to immigration status, reproductive healthcare, and gender-affirming care — was also under consideration at the December 1 session. The Housing, Community Development & Public Health Committee was expected to review the Martinez ordinance; its final status at close of session was not confirmed in available reporting. The two measures together represent a legislative maturation of the council's approach to surveillance governance: rather than the binary removal-versus-retention fight that dominated October and November, the December session produced substantive policy infrastructure for how Toledo governs data-intensive technology contracts going forward."
+  ],
+  "why_it_matters": "The Melden data privacy ordinance is the most significant structural outcome of a six-month Flock governance debate that produced multiple failed removal votes, an independent city auditor review, and persistent community pressure. By anchoring the ordinance to all technology contracts rather than Flock alone, council created a compliance framework that will apply to future procurement — including AI tools, predictive policing systems, and data analytics platforms the city may consider as federal and state funding opportunities expand. The unanimity (11-0) is striking given the 8-4 Flock renewal split from June and the procedural 6-5 battles of October and November. It signals that the full council can find common ground on governance standards even where members remain divided on individual tools.",
+
+  "people": [
+    {
+      "name": "Sam Melden",
+      "role": "Toledo City Council member",
+      "search_terms": "Sam Melden Toledo City Council data privacy ordinance 2026"
+    },
+    {
+      "name": "Adam Martinez",
+      "role": "Toledo City Council member, District 2",
+      "search_terms": "Adam Martinez Toledo City Council District 2 Flock surveillance ordinance 2026"
+    }
+  ],
+
+  "sources": [
+    {
+      "title": "The Blade — Toledo council legislates broader data privacy rules amid Flock debate (December 1, 2026)",
+      "url": "https://www.toledoblade.com/local/city/2026/12/01/toledo-council-legislates-broader-data-privacy-rules-amid-flock-debate/stories/20261201122"
+    }
+  ],
+
+  "locations": [
+    {
+      "shape": "point",
+      "label": "Toledo City Council — One Government Center",
+      "match": null,
+      "lat": 41.6617,
+      "lon": -83.5548
+    }
+  ],
+
+  "external_map_link": null,
+
+  "related_story_ids": ["toledo-flock-cameras-vote"],
+
+  "search_terms": "Toledo data privacy ordinance Sam Melden technology contracts council December 2026 Flock surveillance vendor policy"
+}

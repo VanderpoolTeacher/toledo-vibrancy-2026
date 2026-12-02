@@ -1,0 +1,88 @@
+{
+  "id": "lucas-county-boe-ballot-crisis-2026",
+  "headline": "Lucas County Board of Elections omits 2,567 ballots from November count, flipping Ohio House District 44 — state places board under highest-level oversight, director and deputy director expected to be fired",
+  "section": "Citywide",
+  "tags": ["citywide"],
+
+  "posted_date": "2026-12-02",
+  "source_date": "2026-12-01",
+  "last_updated": "2026-12-02",
+
+  "paragraphs": [
+    "The Lucas County Board of Elections discovered that 2,567 early in-person ballots cast at the downtown Toledo early-voting location were omitted from the county's November 3 election results before certification on November 23. The discrepancy came to light while staff were preparing for a court-ordered recount of Ohio House District 44. With the corrected totals, Democrat David Fournier leads Republican Edward Schimmel by approximately 312 votes — a reversal from Schimmel's pre-correction 40-vote margin. The 44th district includes portions of Lucas, Wood, and Ottawa counties. Board chairman Fritz Schoen told reporters the physical ballots were not lost or destroyed; the error occurred when staff rebuilt the election database prior to certification, leaving the early-vote batch out of the official count. The board voted to amend and recertify the results on December 1, and apologized publicly to Lucas County voters and to both candidates and their campaigns.",
+    "Ohio Secretary of State Frank LaRose placed the Lucas County Board of Elections under Level 3 Administrative Oversight — the state's highest level of remediation — and deployed a bipartisan team to observe the recount and audit process, calling the board's deficiencies 'wholly unacceptable.' Chairman Schoen told reporters that director LaVera Scott and deputy director Tim Monaco are expected to be terminated, potentially as early as the December 3 recount session. Despite the revised margin falling outside the automatic-recount threshold, the previously ordered recount of District 44 will proceed alongside a recount of Issue 14. Ottawa County is conducting a separate recount of the House 44 portion of that county. The sequence — amendment, state oversight, expected firings, and pending recounts — represents the most consequential election administration failure in Lucas County since prior Secretary of State interventions in 2014 and 2019."
+  ],
+  "why_it_matters": "The omission of 2,567 ballots from a certified result — ballots that change the outcome of a state legislative race — goes to the core credibility of the certification process. With a House seat potentially shifting from Republican to Democrat, the correction carries direct stakes for Ohio's legislative balance of power heading into the 2027 General Assembly session and feeds existing national narratives about election administration reliability. The firing of the county's top elections staff, combined with Level 3 state oversight, launches a period of institutional reconstruction at the BOE that will shape how the county administers the 2027 and 2028 elections. For the Toledo economic development community, the story is a governance signal: fiscal, public safety, and now electoral oversight are all running simultaneously at the county level heading into 2027, compounding the institutional fragility of the region's public infrastructure at a moment of budget stress and leadership transition.",
+
+  "people": [
+    {
+      "name": "Fritz Schoen",
+      "role": "Lucas County Board of Elections Chairman",
+      "search_terms": "Fritz Schoen Lucas County Board of Elections chairman 2026"
+    },
+    {
+      "name": "LaVera Scott",
+      "role": "Lucas County Board of Elections Director",
+      "search_terms": "LaVera Scott Lucas County Board of Elections director 2026"
+    },
+    {
+      "name": "Tim Monaco",
+      "role": "Lucas County Board of Elections Deputy Director",
+      "search_terms": "Tim Monaco Lucas County Board of Elections deputy director 2026"
+    },
+    {
+      "name": "Frank LaRose",
+      "role": "Ohio Secretary of State",
+      "search_terms": "Frank LaRose Ohio Secretary of State Lucas County elections oversight 2026"
+    },
+    {
+      "name": "David Fournier",
+      "role": "Ohio House District 44 candidate (Democrat)",
+      "search_terms": "David Fournier Ohio House District 44 Toledo 2026"
+    },
+    {
+      "name": "Edward Schimmel",
+      "role": "Ohio House District 44 candidate (Republican)",
+      "search_terms": "Edward Schimmel Ohio House District 44 Toledo 2026"
+    }
+  ],
+
+  "sources": [
+    {
+      "title": "13abc — Lucas County elections board finds 2,567 uncounted ballots, changing outcome of Ohio House District 44 race (December 1, 2026)",
+      "url": "https://www.13abc.com/2026/12/01/lucas-county-boe-finds-uncounted-votes-that-would-change-status-ohio-house-race/"
+    },
+    {
+      "title": "13abc — Lucas County Board of Elections apologizes after 2,567 early-voting ballots omitted, and then amended (December 2, 2026)",
+      "url": "https://www.13abc.com/2026/12/02/lucas-county-board-elections-apologizes-after-2567-early-voting-ballots-omitted-then-amended/"
+    },
+    {
+      "title": "WTOL — Firing of top Lucas County election officials expected; state team to arrive Wednesday for oversight",
+      "url": "https://www.wtol.com/article/news/local/ohio/state-oversight-lucas-county-board-of-elections-recount-top-officials-expected-to-be-fired/512-526767ac-425c-4ac9-b508-6cd3ea32f347"
+    },
+    {
+      "title": "WVXU — Democrats may have picked up another Ohio House seat after announcement from Lucas County (December 1, 2026)",
+      "url": "https://www.wvxu.org/2026-12-01/democrats-may-have-picked-up-another-ohio-house-seat-after-announcement-from-lucas-county"
+    },
+    {
+      "title": "Yahoo News — Ohio county finds hundreds of missing ballots that appear to change an election result",
+      "url": "https://www.yahoo.com/news/politics/articles/ohio-county-finds-hundreds-missing-020941032.html"
+    }
+  ],
+
+  "locations": [
+    {
+      "shape": "point",
+      "label": "Lucas County Board of Elections — One Government Center",
+      "match": null,
+      "lat": 41.6617,
+      "lon": -83.5548
+    }
+  ],
+
+  "external_map_link": null,
+
+  "related_story_ids": ["lucas-county-budget-cut-2027", "toledo-public-safety-income-tax", "tps-levy-november-2026"],
+
+  "search_terms": "Lucas County Board of Elections 2567 ballots Ohio House District 44 Fournier Schimmel recount 2026 Fritz Schoen LaVera Scott Tim Monaco Frank LaRose Level 3 oversight Toledo"
+}
