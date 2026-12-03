@@ -1,0 +1,60 @@
+{
+  "id": "toledo-refuse-fee-curbside-recycling-2026",
+  "headline": "Toledo City Council votes 9-2 to accelerate refuse fee increase to $21.50 — move preserves curbside recycling program",
+  "section": "Citywide",
+  "tags": ["citywide"],
+
+  "posted_date": "2026-12-03",
+  "source_date": "2026-12-01",
+  "last_updated": "2026-12-03",
+
+  "paragraphs": [
+    "Toledo City Council voted 9-2 at its December 1, 2026 regular session to accelerate the timeline for previously planned refuse fee increases, moving the monthly residential collection rate to $21.50 effective April 1, 2027 — ahead of the original schedule under the city's existing contract with Republic Services. 13abc and WTOL reported the vote on December 2. Council members Adam Martinez and Theresa Gadus voted no. Martinez cited the need for a resident education program on proper recycling practices before fee increases take effect; the mayor's office and administration supporters framed the acceleration as a necessary mechanism to preserve curbside recycling, which faced elimination under the original rate timeline.",
+    "The vote arrives against the backdrop of Lucas County's decision to shelve its Material Recovery Facility (MRF) project — the county infrastructure that would have provided a local processing destination for recyclables. Without the county MRF, Toledo's curbside recycling depends on its contract with Republic Services remaining viable; the accelerated fee increase provides the revenue offset that makes the contract economics work. For residents with the homestead exemption, a reduced rate applies. The fee increase is the first direct revenue action Toledo City Council has taken on a city service since voters rejected Issue 16 — the 0.25% public safety income tax — on November 3, leaving the mayor's 2027 budget $25 million short and triggering 89 layoffs effective January 4."
+  ],
+  "why_it_matters": "Curbside recycling is a residential quality-of-life signal that also carries real fiscal implications: the fee acceleration funds an ongoing service rather than a cut, in a 2027 budget environment where cuts are the dominant story. For neighborhoods across Toledo, maintaining the recycling program is a baseline expectation that would have produced significant backlash if eliminated; the 9-2 vote suggests broad council consensus on this particular tradeoff. For the economic development community, the vote is a minor positive: it shows council can reach clear majorities on pragmatic service-preservation measures even amid the larger fiscal standoff.",
+
+  "people": [
+    {
+      "name": "Adam Martinez",
+      "role": "Toledo City Council Member, District 2",
+      "search_terms": "Adam Martinez Toledo City Council District 2"
+    },
+    {
+      "name": "Theresa Gadus",
+      "role": "Toledo City Council Member",
+      "search_terms": "Theresa Gadus Toledo City Council"
+    }
+  ],
+
+  "sources": [
+    {
+      "title": "13abc — Toledo council accelerates refuse fee increase to save curbside recycling (December 2, 2026)",
+      "url": "https://www.13abc.com/2026/12/02/toledo-council-accelerates-refuse-fee-increase-save-curbside-recycling/"
+    },
+    {
+      "title": "WTOL — City council bumps up timeline for waste fee increases (December 2, 2026)",
+      "url": "https://www.wtol.com/article/news/local/toledo-city-council-bumps-up-timeline-waste-fee-increases/512-25784c61-16aa-42c6-a411-6c93e772b46c"
+    },
+    {
+      "title": "13abc — Toledo administration proposes earlier refuse fee increase to continue curbside recycling (November 25, 2026)",
+      "url": "https://www.13abc.com/2026/11/25/toledo-administration-proposes-earlier-refuse-fee-increase-continue-curbside-recycling/"
+    }
+  ],
+
+  "locations": [
+    {
+      "shape": "point",
+      "label": "Toledo Government Center — Toledo City Council",
+      "match": null,
+      "lat": 41.6617,
+      "lon": -83.5548
+    }
+  ],
+
+  "external_map_link": null,
+
+  "related_story_ids": ["toledo-public-safety-income-tax", "lucas-county-budget-cut-2027"],
+
+  "search_terms": "Toledo refuse fee curbside recycling $21.50 city council vote Republic Services Lucas County MRF December 2026"
+}

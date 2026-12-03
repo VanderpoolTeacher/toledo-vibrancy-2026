@@ -1,0 +1,68 @@
+{
+  "id": "lucas-county-sheriff-jail-budget-2027",
+  "headline": "Lucas County Sheriff warns 2027 budget cuts close three jail floors and eliminate 170 positions — commissioners dispute responsibility",
+  "section": "Citywide",
+  "tags": ["citywide"],
+
+  "posted_date": "2026-12-03",
+  "source_date": "2026-12-02",
+  "last_updated": "2026-12-03",
+
+  "paragraphs": [
+    "Lucas County Sheriff Mike Navarre announced December 2, 2026 that the commissioners' approved 2027 budget — which removes approximately $8.1 million from his requested General Fund allocation — will force him to close three of the five housing floors at the Lucas County Corrections Center, capping the jail's operational population at 125 inmates and requiring contracts with neighboring county facilities to house the overflow. The cuts would also eliminate 170 positions through a combination of layoffs beginning spring 2027 and attrition over the course of the year. Navarre told WTOL and 13abc the reduced budget 'won't work with what they have given me,' placing the responsibility for public safety impacts squarely on the commissioners' budget decision.",
+    "Commissioner Lisa Sobecki disputed Navarre's characterization, saying the 170-position figure represents the sheriff's own choices about how to absorb cuts rather than a mandated outcome. The commissioners approved the $211.1 million 2027 county budget November 24, cutting $30 million in total spending requested by courts, law enforcement, and county departments to address a projected $27 million structural gap driven primarily by federal SNAP administrative funding reductions. The sheriff's budget confrontation is the most high-profile operational pushback to emerge from the November 24 approval; the Prosecutor's Office and Common Pleas Court had previously contested cut levels in writing during the August budget hearings. 13abc reported December 3 that Navarre and the commissioners remain at odds over responsibility, with no resolution announced."
+  ],
+  "why_it_matters": "A jail operating at 125 beds — roughly a quarter of normal capacity — with contracts farming out overflow inmates to neighboring counties represents a significant contraction of Lucas County's criminal justice infrastructure heading into 2027. The sheriff's office is both a public safety function and an employer for more than 170 people; simultaneous layoffs at the city level (89 effective January 4) and now potential sheriff layoffs compound the regional public-sector employment shock. For economic development, public safety capacity is a site-selector variable; the visible stress across multiple layers of county and city governance — budget gaps, elections board failures, jail closures, layoffs — arrives as the region is competing for major investments in data centers, manufacturing, and housing. The commissioners-versus-sheriff dispute also signals that the November 24 budget may not resolve smoothly — operational pushback from an independently elected sheriff can produce litigation, service failures, or a mid-year budget amendment process.",
+
+  "people": [
+    {
+      "name": "Mike Navarre",
+      "role": "Lucas County Sheriff",
+      "search_terms": "Mike Navarre Lucas County Sheriff Ohio 2026"
+    },
+    {
+      "name": "Lisa Sobecki",
+      "role": "Lucas County Commissioner",
+      "search_terms": "Lisa Sobecki Lucas County Commissioner Ohio 2026"
+    }
+  ],
+
+  "sources": [
+    {
+      "title": "WTOL — Lucas County sheriff warns budget could close 3 jail floors, cost 170 jobs (December 2, 2026)",
+      "url": "https://www.wtol.com/article/news/politics/lucas-county-jail-budget-cuts-floor-closures-sheriff-layoffs-2027/512-6387f46b-012c-4682-ae7b-45f8bf36c09a"
+    },
+    {
+      "title": "13abc — Lucas County sheriff says new budget will cut 170 workers, closing more than half of jail (December 2, 2026)",
+      "url": "https://www.13abc.com/2026/12/02/sheriff-navarre-says-new-budget-will-cut-170-workers-close-more-than-half-jail/"
+    },
+    {
+      "title": "13abc — Lucas County sheriff, commissioner disagree over who is responsible for proposed jail cuts (December 3, 2026)",
+      "url": "https://www.13abc.com/2026/12/03/lucas-county-sheriff-commissioner-disagree-over-who-is-responsible-proposed-jail-cuts/"
+    },
+    {
+      "title": "The Blade — Sheriff warns of layoffs, housing reductions at county jail (December 2, 2026)",
+      "url": "https://www.toledoblade.com/local/police-fire/2026/12/02/lucas-county-sheriff-office-warns-layoffs-county-jail/stories/20261202117"
+    },
+    {
+      "title": "Yahoo News — Lucas County sheriff warns budget could close 3 jail floors, cost 170 jobs",
+      "url": "https://www.yahoo.com/news/us/articles/lucas-county-sheriff-warns-budget-150623598.html"
+    }
+  ],
+
+  "locations": [
+    {
+      "shape": "point",
+      "label": "Lucas County Corrections Center — 1550 Canton Ave., Toledo",
+      "match": null,
+      "lat": 41.6523,
+      "lon": -83.5399
+    }
+  ],
+
+  "external_map_link": null,
+
+  "related_story_ids": ["lucas-county-budget-cut-2027", "toledo-public-safety-income-tax", "lucas-county-boe-ballot-crisis-2026"],
+
+  "search_terms": "Lucas County Sheriff Navarre jail budget 2027 170 jobs layoffs floor closures Sobecki commissioners Toledo Ohio"
+}
