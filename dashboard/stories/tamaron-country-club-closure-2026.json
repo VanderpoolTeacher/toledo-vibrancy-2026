@@ -1,0 +1,45 @@
+{
+  "id": "tamaron-country-club-closure-2026",
+  "headline": "Tamaron Country Club closes suddenly, leaving west Toledo event venue uncertain and booked weddings scrambling",
+  "section": "Citywide",
+  "tags": ["citywide"],
+
+  "posted_date": "2026-12-05",
+  "source_date": "2026-12-01",
+  "last_updated": "2026-12-05",
+
+  "paragraphs": [
+    "Tamaron Country Club, a longtime event venue at 2162 West Alexis Road in Toledo, closed on December 1, 2026 with only days of notice to couples who had booked weddings and other events there. 13abc reported November 30 that couples learned of the closure by phone call on Friday, November 27 — four days before the December 1 shuttering. The venue attributed the closure to an inability to hold a liquor license; a Tamaron representative who declined to appear on camera told 13abc that the closure stemmed from a dispute between the business and the property's owner over the license arrangement. Full refunds were promised to affected customers, with checks reportedly mailed or available for pickup at the venue.",
+    "The property owner has not disclosed plans for the Alexis Road site following the club's departure. Tamaron had operated as a banquet and event venue after its golf course closed in 2018, serving as a significant west Toledo private event destination. The sudden December 1 closure — with minimal notice, no publicly announced replacement operator, and no stated property disposition plan — creates a gap in west Toledo's private event venue market and leaves the site's future use undefined heading into 2027."
+  ],
+  "why_it_matters": "Tamaron's abrupt closure — with 72 hours of notice to booked clients — illustrates the operational fragility of private event venues operating under lease and licensing arrangements. The site itself, a substantial property on West Alexis Road where the former golf course and clubhouse once operated, now has no announced use or new operator. The property's redevelopment trajectory is a west Toledo real estate watch item for 2027.",
+
+  "people": [],
+
+  "sources": [
+    {
+      "title": "13abc — Tamaron Country Club closure disrupts wedding plans (November 30, 2026)",
+      "url": "https://www.13abc.com/2026/11/30/tamaron-country-club-closure-disrupts-wedding-plans/"
+    },
+    {
+      "title": "NewsForce247 — Tamaron Country Club Closes in Toledo, Leaving Booked Weddings Scrambling",
+      "url": "https://newsforce247.com/tamaron-country-club-closes-in-toledo-leaving-booked-weddings-scrambling/"
+    }
+  ],
+
+  "locations": [
+    {
+      "shape": "point",
+      "label": "Tamaron Country Club — 2162 W. Alexis Rd.",
+      "match": "2162 West Alexis Road",
+      "lat": 41.7021,
+      "lon": -83.5978
+    }
+  ],
+
+  "external_map_link": null,
+
+  "related_story_ids": [],
+
+  "search_terms": "Tamaron Country Club Toledo closed 2026 wedding venue Alexis Road closure west Toledo"
+}
