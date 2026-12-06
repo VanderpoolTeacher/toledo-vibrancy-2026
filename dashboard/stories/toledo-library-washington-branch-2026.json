@@ -1,0 +1,53 @@
+{
+  "id": "toledo-library-washington-branch-2026",
+  "headline": "Toledo Lucas County Public Library opens new Washington Branch — first facility delivered from $153 million 'Building for the Future' capital plan",
+  "section": "Citywide",
+  "tags": ["citywide"],
+
+  "posted_date": "2026-12-06",
+  "source_date": "2026-12-05",
+  "last_updated": "2026-12-06",
+
+  "paragraphs": [
+    "The Toledo Lucas County Public Library opened its new Washington Branch at 3025 W. Alexis Road on December 5, 2026, with a grand opening celebration from 11 a.m. to 1 p.m. The 20,000-square-foot facility — nearly 50% larger than the 12,645-square-foot former branch — sits on an eight-acre campus near Alexis and Tremainsville roads and houses the library's operations center and the Friends of the Library book center alongside public service space. The old Washington Branch location on Harvest Lane closed in August 2026 to make way for a Washington Local Schools middle school redevelopment.",
+    "The Washington Branch is the first facility completed under the library's $153 million 'Building for the Future' capital improvement plan, funded by a November 2024 bond issue that voters passed with 59% approval. The new building includes a drive-through for holds pickup, in-library laptop lending, and a children's play village. 13abc reported a packed house on opening day. The library system also secured renewed operational funding in November 2026 when voters approved the 3-mill Issue 8 levy (generating an estimated $34 million annually through 2031), giving the system stable operations as it proceeds through its multi-year facility modernization."
+  ],
+  "why_it_matters": "The Washington Branch opening is the first physical delivery from a $153 million capital plan voters funded in November 2024 — a signal that the library system is executing on its long-range infrastructure commitments. The new facility is 50% larger than what it replaces and located on a more accessible campus in the Alexis-Tremainsville corridor, an area of west Toledo undergoing commercial change. For the economic development community, modern library infrastructure serves as a talent-retention and quality-of-life signal in site-selector conversations, while the levy renewal and capital execution demonstrate that civic institutions can maintain community investment momentum even in a challenging fiscal environment for local government.",
+
+  "people": [],
+
+  "sources": [
+    {
+      "title": "13abc — Toledo Lucas County Public Library opens new Washington Branch on West Alexis Road (December 6, 2026)",
+      "url": "https://www.13abc.com/2026/12/06/toledo-lucas-county-public-library-opens-new-washington-branch-west-alexis-road/"
+    },
+    {
+      "title": "WTOL — Toledo Library to open new Washington Branch on Dec. 5",
+      "url": "https://www.wtol.com/article/news/local/toledo-library-to-open-new-washington-branch-on-dec-5/512-4d6cad25-517f-4ca5-bcc1-179856effa31"
+    },
+    {
+      "title": "NewsForce247 — Toledo's New Washington Branch Library Opens Its Doors Saturday",
+      "url": "https://newsforce247.com/toledos-new-washington-branch-library-opens-its-doors-saturday/"
+    },
+    {
+      "title": "WTOL — New Washington branch library takes shape in west Toledo, December 2026 opening planned",
+      "url": "https://www.wtol.com/article/news/local/new-washington-branch-library-construction-update-opening-date/512-ceaf62c7-91c5-44f4-b2c2-4e7a42f392c0"
+    }
+  ],
+
+  "locations": [
+    {
+      "shape": "point",
+      "label": "Washington Branch — 3025 W. Alexis Rd.",
+      "match": "3025 W. Alexis Road",
+      "lat": 41.7000,
+      "lon": -83.6155
+    }
+  ],
+
+  "external_map_link": null,
+
+  "related_story_ids": ["lucas-county-library-imagination-station-levies"],
+
+  "search_terms": "Toledo Lucas County Public Library Washington Branch West Alexis Road opening 2026 Building for the Future capital plan bond issue west Toledo"
+}
