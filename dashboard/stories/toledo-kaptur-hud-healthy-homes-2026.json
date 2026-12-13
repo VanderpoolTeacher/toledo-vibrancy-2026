@@ -1,0 +1,45 @@
+{
+  "id": "toledo-kaptur-hud-healthy-homes-2026",
+  "headline": "Rep. Kaptur announces $4M HUD Healthy Homes grant to identify and fix hazards in older Toledo homes",
+  "section": "Citywide",
+  "tags": ["citywide"],
+
+  "posted_date": "2026-12-13",
+  "source_date": "2026-12-11",
+  "last_updated": "2026-12-13",
+
+  "paragraphs": [
+    "Representative Marcy Kaptur announced on December 11, 2026 that Toledo will receive a $4 million federal grant from the U.S. Department of Housing and Urban Development's Healthy Homes program. The grant is intended to identify and remediate health and safety hazards in older Toledo housing stock — including lead paint, mold, structural instability, and ventilation deficiencies. Toledo's older housing inventory, concentrated in lower-income neighborhoods on the city's north and east sides, presents above-average lead and housing-condition risks. The HUD Healthy Homes program funds direct remediation work in owner-occupied and rental properties where hazards pose health risks to residents, with priority given to households with children under six.",
+    "The $4 million grant arrives against Toledo's proposed 2027 budget cuts, which would eliminate the city's proactive demolition program and reduce blight-removal crews from three to one. HUD Healthy Homes funding is federally administered and targeted to habitability hazards rather than demolition — meaning it addresses a complementary but distinct segment of Toledo's housing-condition challenge. The grant will be administered locally through the city or a designated partner agency; implementation details and the program administrator were not publicly confirmed in available reporting as of this brief."
+  ],
+
+  "why_it_matters": "Toledo has one of the highest concentrations of pre-1940 housing stock in the Midwest — a physical condition that correlates directly with lead exposure, particularly in children. Lead abatement and healthy homes investments are a housing stabilization and public health tool that have demonstrated returns in school readiness and lifetime health outcomes. The $4 million injection arrives as Toledo's own municipal housing and blight capacity is contracting under the proposed 2027 budget cuts. For neighborhoods where housing hazards are concentrated alongside vacant properties and blight, federal Healthy Homes funding represents a stabilization investment that the city's own resources can no longer fully support.",
+
+  "people": [
+    {
+      "name": "Marcy Kaptur",
+      "role": "U.S. Representative, Ohio's 9th Congressional District",
+      "search_terms": "Marcy Kaptur Toledo Ohio Congresswoman HUD housing"
+    }
+  ],
+
+  "sources": [
+    { "title": "Rep. Kaptur press release — Kaptur Announces $4 Million HUD Healthy Homes Grant for Toledo (December 11, 2026)", "url": "https://kaptur.house.gov/media/press-releases/kaptur-announces-4-million-hud-healthy-homes-grant-toledo" }
+  ],
+
+  "locations": [
+    {
+      "shape": "point",
+      "label": "Toledo — citywide housing program",
+      "match": null,
+      "lat": 41.6639,
+      "lon": -83.5552
+    }
+  ],
+
+  "external_map_link": null,
+
+  "related_story_ids": ["mission-point-homeless-housing", "land-bank-mann-1b-milestone-ose", "warren-sherman-townhomes-cbp", "braden-church-affordable-housing-toledo-2026"],
+
+  "search_terms": "Toledo HUD Healthy Homes grant Kaptur lead paint housing hazard remediation federal 2026"
+}
