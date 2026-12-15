@@ -1,0 +1,46 @@
+{
+  "id": "lucas-county-dorr-street-industrial-site-2026",
+  "headline": "90-acre industrial site west of Dorr Street/I-475 interchange moves toward county certification — EDCO board approves cultural resource study",
+  "section": "Citywide",
+  "tags": ["citywide"],
+
+  "posted_date": "2026-12-15",
+  "source_date": "2026-12-14",
+  "last_updated": "2026-12-15",
+
+  "paragraphs": [
+    "A 90-acre development site west of the I-475 Dorr Street interchange is moving through Lucas County's site-readiness certification pipeline, the Toledo Blade reported December 14, 2026. The site spans 15 parcels north and south of Dorr Street and could support at least five industrial, manufacturing, or warehousing buildings, according to materials presented to the Lucas County Economic Development Corporation (EDCO) board. Jamie Beier Grant, the county's economic development director, made the presentation; no developer was publicly named in available reporting.",
+    "The EDCO board approved $7,045 to fund a cultural resource study — the step required to advance the site through the county's site-readiness certification program. Site certification prepares properties for large employer recruitment by completing environmental, cultural, and infrastructure assessments ahead of any prospect's formal interest, compressing the due-diligence timeline for corporate site selectors. The Dorr Street site sits adjacent to the I-475 interchange, a commercial and logistics corridor along Toledo's west side."
+  ],
+  "why_it_matters": "Lucas County's site certification program gives the region a shovel-ready industrial product at a moment when manufacturing and logistics inquiries are active across northwest Ohio. A certified 90-acre site near a major interchange can respond to a corporate site-selector requirement within days rather than months — a competitive advantage in a market where speed-to-occupancy often determines facility location. Five potential buildings on 90 acres represents a mid-size industrial campus capable of accommodating a range of employers, from advanced manufacturing to distribution. The investment in site readiness signals that Lucas County EDCO is actively preparing the pipeline for the next wave of industrial inquiries.",
+  "people": [
+    {
+      "name": "Jamie Beier Grant",
+      "role": "Economic Development Director, Lucas County",
+      "search_terms": "Jamie Beier Grant Lucas County economic development director"
+    }
+  ],
+
+  "sources": [
+    {
+      "title": "The Blade — 90-acre industrial development planned west of Dorr Street interchange (December 14, 2026)",
+      "url": "https://www.toledoblade.com/business/development/2026/12/14/90-acre-industrial-development-planned-west-dorr-street-interchange/stories/20261214095"
+    }
+  ],
+
+  "locations": [
+    {
+      "shape": "point",
+      "label": "Dorr Street / I-475 interchange area — proposed 90-acre industrial site",
+      "match": null,
+      "lat": 41.6540,
+      "lon": -83.6350
+    }
+  ],
+
+  "external_map_link": null,
+
+  "related_story_ids": ["lcready-site-certification", "tcic-board-sehlhorst-shovel-ready", "jvis-toledo-molding-die"],
+
+  "search_terms": "Lucas County industrial development Dorr Street I-475 interchange site certification EDCO Jamie Beier Grant warehousing manufacturing 2026"
+}
