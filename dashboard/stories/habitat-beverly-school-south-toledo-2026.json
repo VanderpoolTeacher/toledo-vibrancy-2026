@@ -1,0 +1,40 @@
+{
+  "id": "habitat-beverly-school-south-toledo-2026",
+  "headline": "Toledo City Council approves 9-home Habitat for Humanity development at former Beverly School site in South Toledo",
+  "section": "Citywide",
+  "tags": ["citywide"],
+
+  "posted_date": "2026-12-17",
+  "source_date": "2026-12-16",
+  "last_updated": "2026-12-17",
+
+  "paragraphs": [
+    "Toledo City Council voted December 16 to approve a Maumee Valley Habitat for Humanity project at the former Beverly School site at Rugby Drive and Copland Boulevard in South Toledo, The Blade reported. The plan calls for nine single-family homes on the former school property. The Toledo City Plan Commission had recommended approval in November, with conditions including sidewalks and streetlights."
+  ],
+  "why_it_matters": "The Beverly School project follows the pattern of adaptive reuse of closed TPS buildings for affordable housing — a strategy the city and county have been advancing as a way to put surplus school sites back into productive residential use while adding owner-occupied affordable units. Nine homes on a former school site in South Toledo is a modest but concrete example of the pipeline working: Plan Commission review, council approval, and a qualified nonprofit developer ready to build. For neighborhoods where vacant institutional properties have sat idle, Habitat projects provide a fully maintained new-construction product that can stabilize adjacent property values.",
+
+  "people": [],
+
+  "sources": [
+    {
+      "title": "The Blade — Toledo City Council greenlights Habitat project at former school site (December 16, 2026)",
+      "url": "https://www.toledoblade.com/local/city/2026/12/16/toledo-city-council-gives-greenlights-habitat-project-at-former-school-site/stories/20261216096"
+    }
+  ],
+
+  "locations": [
+    {
+      "shape": "point",
+      "label": "Former Beverly School site — Rugby Dr & Copland Blvd, South Toledo",
+      "match": null,
+      "lat": 41.6341,
+      "lon": -83.5712
+    }
+  ],
+
+  "external_map_link": null,
+
+  "related_story_ids": ["tps-school-sites-affordable-housing-2026", "harvard-elementary-south-toledo-redevelopment", "warren-sherman-townhomes-cbp"],
+
+  "search_terms": "Maumee Valley Habitat for Humanity Beverly School site Rugby Drive Copland Boulevard South Toledo affordable housing 2026"
+}

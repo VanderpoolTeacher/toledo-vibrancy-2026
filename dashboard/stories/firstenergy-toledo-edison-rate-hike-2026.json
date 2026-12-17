@@ -1,0 +1,41 @@
+{
+  "id": "firstenergy-toledo-edison-rate-hike-2026",
+  "headline": "Lucas County and Toledo City Council oppose FirstEnergy rate hike — public hearing at One Government Center December 17",
+  "section": "Citywide",
+  "tags": ["citywide"],
+
+  "posted_date": "2026-12-17",
+  "source_date": "2026-12-15",
+  "last_updated": "2026-12-17",
+
+  "paragraphs": [
+    "Lucas County commissioners and Toledo City Council each passed resolutions this week urging the Ohio Public Utilities Commission (PUCO) to reject a proposed FirstEnergy/Toledo Edison residential rate increase, The Blade reported December 15. The proposed rate increase would add approximately $8 per month to a typical Toledo Edison residential customer's bill. County and city leaders framed their opposition around the burden on households already facing rising municipal fees and reduced city services under the proposed 2027 budget.",
+    "PUCO scheduled a public input hearing on the proposed rate increase for the evening of December 17 at One Government Center in downtown Toledo. The hearing gives Toledo-area residents and businesses a formal opportunity to submit testimony for the record before PUCO reaches a final determination on the rate case."
+  ],
+  "why_it_matters": "A residential utility rate increase lands against Toledo households at a moment of fiscal stress: the city's proposed 2027 budget eliminates pools, recycling, and youth programming, the proposed refuse fee is already set to rise, and municipal income tax collections are running below projections. For the economic development community, rising utility costs are a material input for businesses evaluating or located in the Toledo service territory. The formal opposition from both county commissioners and city council signals that elected leaders expect constituent pushback and want PUCO to hear it. Whether PUCO approves, modifies, or rejects the rate request will be a significant near-term utility cost outcome for the region.",
+
+  "people": [],
+
+  "sources": [
+    {
+      "title": "The Blade — County, city leaders push back against proposed energy hike (December 15, 2026)",
+      "url": "https://www.toledoblade.com/local/city/2026/12/15/county-city-leaders-push-back-against-proposed-energy-hike/stories/20261215115"
+    }
+  ],
+
+  "locations": [
+    {
+      "shape": "point",
+      "label": "One Government Center — PUCO public hearing, December 17",
+      "match": null,
+      "lat": 41.6617,
+      "lon": -83.5548
+    }
+  ],
+
+  "external_map_link": null,
+
+  "related_story_ids": ["toledo-public-safety-income-tax", "lucas-county-budget-cut-2027", "toledo-refuse-fee-curbside-recycling-2026"],
+
+  "search_terms": "FirstEnergy Toledo Edison rate hike PUCO rate increase Lucas County Toledo City Council opposition 2026"
+}
